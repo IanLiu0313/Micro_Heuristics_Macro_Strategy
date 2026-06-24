@@ -1,0 +1,11 @@
+# Reproducible conda env for the capability-sourcing ABM.
+# Create with:  conda env create -f environment.yml
+# Update with:  conda env update -f environment.yml --prune
+name: j1-markets
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

@@ -1,0 +1,13 @@
+# Pinned scientific stack for the j1-markets env (Python 3.11).
+# Versions are the exact tested set.
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.8.0
+SALib==1.5.2
+networkx==3.6.1
+matplotlib==3.10.9
+plotly==6.7.0
+pytest==9.0.3
+PyYAML==6.0.3
+pyarrow==24.0.0
